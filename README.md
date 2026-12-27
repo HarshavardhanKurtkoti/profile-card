@@ -23,13 +23,13 @@
 
 ### 🚀 Highlighted AI & Web Projects
 
-| 🎌 Project | 💻 Tech | ⭐ |
-|:---|:---:|:---:|
-| [🧠 AI Assistant Engine](https://github.com/HarshavardhanKurtkoti/ai-assistant) | `Python` `PyTorch` | 25 |
-| [🌐 Full Stack Web App](https://github.com/HarshavardhanKurtkoti/full-stack-app) | `React` `Node.js` | 15 |
-| [🤖 Intelligent Scraper API](https://github.com/HarshavardhanKurtkoti/scraper-api) | `Python` `FastAPI` | 10 |
-| [📈 Real-time Analytics Dashboard](https://github.com/HarshavardhanKurtkoti/analytics-dashboard) | `Next.js` `TypeScript` | 8 |
-| [⚡ Machine Learning Pipeline](https://github.com/HarshavardhanKurtkoti/ml-pipeline) | `Python` `Docker` | 5 |
+| Project | Engineering focus |
+|:---|:---|
+| [Mnemora](https://mnemora.harshakurtkoti.in/) | Hybrid retrieval, reranking and validated citations |
+| [RAG Observability](https://monitor.mnemora.harshakurtkoti.in/) | Tracing, evaluation and quality monitoring |
+| [ORBIT](https://orbit.harshakurtkoti.in/) | Spatial productivity and AI-assisted planning |
+| [MotionDesk](https://motiondesk.harshakurtkoti.in/) | Real-time browser-based hand and face tracking |
+| [SmartGanga](https://cha-cha-chaudari.harshakurtkoti.in/) | Interactive bilingual conversational AI |
 
 <br/>
 
@@ -45,8 +45,7 @@
 
 ### 📊 GitHub Stats & Graphs
 
-<img src="./harsha-stats.svg?v=2" alt="GitHub Stats" height="185"/>
-<img src="./harsha-langs.svg?v=2" alt="Top Languages" height="185"/>
+<a href="https://github.com/HarshavardhanKurtkoti#js-contribution-activity">View my current GitHub contribution activity</a>
 
 <br/><br/>
 
@@ -59,10 +58,7 @@
 
 <br/><br/>
 
-<!-- 🏆 Trophies (local animated SVG — always loads) -->
-<img src="./harsha-trophies.svg?v=2" alt="Trophies" width="95%"/>
 
-<br/><br/>
 
 ### 🐍 Watch the snake eat my contributions
 
